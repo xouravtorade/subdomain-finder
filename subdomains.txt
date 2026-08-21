@@ -1,0 +1,11 @@
+# Starter subdomain wordlist
+www
+mail
+admin
+test
+dev
+api
+ftp
+blog
+shop
+login
